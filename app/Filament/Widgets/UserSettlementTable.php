@@ -199,6 +199,6 @@ class UserSettlementTable extends TableWidget
 
     public static function canView(): bool
     {
-        return $user->national_id && $user->mobile_phone_1;
+        return empty($user->national_id) && empty($user->mobile_phone_1);
     }
 }
